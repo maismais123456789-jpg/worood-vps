@@ -1,0 +1,164 @@
+/* ---------- إعدادات عامة لكل الصفحات ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background-color:  #f8bbd0;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color:  #f48fb1;
+  overflow: hidden;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+}
+
+nav ul li a {
+  display: inline-block;
+  color: white;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color:  #ec407a;
+}
+
+footer {
+  background-color: #f8bbd0;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 30px;
+}
+
+/* ---------- الصفحة الرئيسية homepage.html ---------- */
+
+/* تنظيم المحتوى */
+main {
+  padding: 20px;
+}
+
+/* تنسيق الصور والفيديو */
+img {
+  width: 200px;
+  height: auto;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+}
+
+/* تنسيق العناوين */
+h1, h2, h3 {
+  color:  #ad1457;
+}
+
+/* ---------- صفحة التسجيل signup.html ---------- */
+
+.signup-form {
+  background-color: #fce4ec;
+  width: 400px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* الحقول */
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"] {
+  width: 100%;
+  height: 35px;
+  margin-bottom: 15px;
+  padding: 5px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* زر الإرسال */
+.signup-form input[type="submit"] {
+  background-color:  #f06292;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.signup-form input[type="submit"]:hover {
+  background-color: #d81b60;
+}
+
+/* ---------- صفحة اتصل بنا contact.html ---------- */
+
+.contact-form {
+  background-color: #fce4ec;
+  width: 400px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* الحقول */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* تكبير مربع الرسالة */
+.contact-form textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* زر الإرسال */
+.contact-form input[type="submit"] {
+  background-color:  #f06292;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-form input[type="submit"]:hover {
+  background-color: #d81b60;
+}
+
+/* خريطة Google */
+.map-container iframe {
+  display: block;
+  margin: 20px auto;
+  border: 2px solid #ccc;
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+}
